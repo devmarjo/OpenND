@@ -1,7 +1,7 @@
-# Deploy de app Quasar (SPA) para o servidor Lightsail (serve.marjo.dev)
+# Deploy de app Quasar (SPA) para o servidor Lightsail (server.marjo.dev)
 # Copiar para .github/workflows/deploy.yml no repositório e ajustar APP_DIR, BRANCH e DEPLOY_PATH.
 # Secrets do repositório: DEPLOY_HOST, DEPLOY_USER, DEPLOY_SSH_KEY, DEPLOY_KNOWN_HOSTS
-name: Deploy serve.marjo.dev
+name: Deploy server.marjo.dev
 
 on:
   push:
